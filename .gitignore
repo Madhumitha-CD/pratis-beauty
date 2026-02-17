@@ -1,0 +1,17 @@
+# Ignore zip & backups
+*.zip
+*.rar
+*.7z
+
+# Ignore server junk
+cache/
+logs/
+tmp/
+
+# Allow videos (DO NOT ignore these)
+!*.mp4
+!*.webm
+!*.mov
+
+# Env files
+.env

@@ -1,0 +1,701 @@
+@media (max-width: 992px) {
+
+
+
+
+    #header .logo img {
+        max-height: 85px;
+    }
+
+
+
+    .home01 h1 span {
+        font-size: 38px;
+        padding-bottom: 0px;
+    }
+
+    .home01 h1 {
+        line-height: 35px;
+        font-size: 22px;
+        margin-top: 1em;
+    }
+
+    .home01 p {
+        font-size: 14px;
+        line-height: 31px;
+    }
+
+    .section-sigs-sag01 .card-header img {
+        position: relative;
+        right: 0px;
+        padding: 0px;
+    }
+
+    .section-sigs-sag01 .card-block h4 {
+        font-size: 26px;
+    }
+
+    .section-sigs-sag01 .card-block p {
+        font-size: 14px;
+        line-height: 33px;
+    }
+
+    .section-sigs-sag01 .card-block p br {
+        display: none;
+    }
+
+    .section-sigs-sag01 .card-block {
+        background-color: #151515;
+        padding: 20px;
+    }
+
+    .section-sigs-sag01 .card-block .btn-primary {
+        padding: 4px 15px;
+        font-size: 14px;
+    }
+
+
+    .section-sigs-sag02 .card-block h4 {
+        font-size: 26px;
+    }
+
+    .section-sigs-sag02 .card-block p {
+        font-size: 14px;
+        line-height: 33px;
+    }
+
+    .section-sigs-sag02 .card-block p br {
+        display: none;
+    }
+
+    .section-sigs-sag02 .card-block {
+        background-color: #151515;
+        padding: 20px;
+    }
+
+    .section-sigs-sag02 .card-block .btn-primary {
+        padding: 4px 15px;
+        font-size: 14px;
+    }
+
+    .section-sigs-sag02 .card-header img {
+        position: relative;
+        left: 0px;
+        padding: 10px;
+    }
+
+
+    .testi01 h2 span {
+        font-size: 36px;
+    }
+
+    .testi01 h2 .bi {
+        font-size: 30px;
+    }
+
+    .testi01 h2 {
+        line-height: 34px;
+        text-align: center;
+        font-size: 20px;
+    }
+
+    .cont-bd p {
+        font-size: 13px;
+    }
+
+    .cont-bd h5 {
+        font-size: 14px;
+    }
+
+    .aligner .bi {
+        color: #000;
+        font-size: 20px;
+    }
+
+
+    .footer-info img {
+        max-width: 100%;
+        width: 229px;
+    }
+
+    #footer .footer-top h4 {
+        font-size: 17px;
+        padding-bottom: 10px;
+    }
+
+    #footer .footer-top .footer-newsletter p {
+        font-size: 13px;
+    }
+
+    #footer .footer-top .footer-links ul li {
+        font-size: 13px;
+    }
+
+    .copyright p {
+        font-size: 13px;
+        line-height: 26px;
+    }
+
+    .back-to-top {
+        right: 15px;
+        bottom: 35px;
+        width: auto;
+        height: auto;
+        border-radius: 50%;
+    }
+
+    .back-to-top i {
+        font-size: 26px;
+        padding: 5px;
+    }
+
+    #footer .footer-top .footer-links img {
+        max-width: 100%;
+        width: 117px;
+    }
+
+    section {
+        padding: 30px 0;
+    }
+
+    .about-01 .card-block .card-title span {
+        font-size: 34px;
+        display: inline;
+        line-height: 34px;
+    }
+
+    .about-01 .card-block .card-title {
+        line-height: 27px;
+        font-size: 20px;
+        margin-bottom: 1em;
+        margin-top: 0.6em;
+    }
+
+    .about-01 .card-block .card-text {
+        font-size: 14px;
+        line-height: 25px;
+        letter-spacing: 0.5px;
+        text-align: justify;
+        color: #222;
+    }
+
+    .about-01 .card-block .btn-primary {
+        padding: 5px 20px;
+        font-size: 13px;
+        margin-bottom: 0.6em;
+    }
+
+    .cont-why h4 {
+        font-size: 30px;
+        color: #fff;
+        line-height: 40px;
+    }
+
+    .cont-why p {
+        font-size: 13px;
+        line-height: 30px;
+    }
+
+    .about-02 .card-block {
+        padding: 10px;
+    }
+
+    .cont-same h4 {
+        font-size: 20px;
+    }
+
+    .cont-same p {
+        font-size: 13px;
+    }
+
+    .title01 {
+        font-size: 35px;
+    }
+
+    .about-01 .card-block .card-text {
+        font-size: 13px;
+    }
+
+    .contact-us01 h1 {
+        font-size: 30px;
+    }
+
+    .contact-us01 .card-block h4 {
+        font-size: 18px;
+    }
+
+    .contact-us01 .card-block p {
+        font-size: 14px;
+        margin-bottom: 1.5em;
+    }
+
+    .contact-us01 .flex-row {
+        flex-direction: row !important;
+    }
+
+    .contact-us02 h4 {
+        font-size: 18px;
+        margin-top: 0.6em;
+    }
+
+    .contact-us02 form label {
+        font-size: 14px;
+    }
+
+    .contact-us02 form .form-control {
+        font-size: 16px;
+        border-radius: 10px;
+    }
+
+    .contact-us02 form .btn-primary {
+        padding: 5px 25px;
+        font-size: 16px;
+    }
+
+    .navbar .getstarted .bi {
+        display: none;
+    }
+
+
+
+    .master-float-icons {
+        position: fixed;
+        right: 0;
+        top: 40%;
+        z-index: 9999;
+        display: initial;
+    }
+
+    .master-float-icons a {
+        display: block;
+        opacity: 1;
+        color: #fff;
+        padding: 2px 4px;
+        font-size: 18px;
+    }
+
+    .master-float-icons a:hover {
+        opacity: 1;
+    }
+
+    .master-float-icons a.facebook {
+        background-color: #000;
+    }
+
+    .master-float-icons a.instagram {
+        background-color: #00a550;
+    }
+
+    .master-float-icons a.twitter {
+        background-color: #000;
+    }
+
+    .master-float-icons a.youtube {
+        background-color: #dc831b;
+    }
+
+    .master-float-icons a.whatsapp {
+        background-color: #000;
+    }
+
+    .master-float-icons a.pinterest {
+        background-color: #00a550;
+    }
+
+
+
+    .services-page01 h1 {
+        font-size: 26px;
+        margin-bottom: 0em;
+    }
+
+    .services-page01 {
+        padding: 0px;
+    }
+
+    .services-page01 .card-header {
+        padding: 7px;
+    }
+
+    .services-page01 .card {
+        padding: 5px;
+    }
+
+    .services-page01 .card-block .card-title {
+        font-size: 18px;
+    }
+
+    .services-page01 .card-block {
+        padding: 7px;
+    }
+
+    .services-page01 .card-block .card-text {
+        font-size: 14px;
+        line-height: 28px;
+    }
+
+    .services-page01 .card-block .card-title {
+        margin-bottom: 0.3em;
+        line-height: 35px;
+        font-size: 20px;
+    }
+
+    .services-page01 .card-block .btn-primary {
+        font-size: 13px;
+        padding: 3px 10px;
+        color: #333;
+    }
+
+    .services-page01 .card-header img {
+        border-radius: 10px;
+    }
+
+
+
+    .sub-headi01 {
+        font-size: 25px;
+    }
+
+    .rental-jewellery01 h3 {
+        padding: 4px 10px;
+        border-radius: 5px;
+        font-size: 16px;
+    }
+
+    .rental-jewellery01 .card-header .card-title {
+        font-size: 14px;
+    }
+
+    .rental-jewellery01 .card-header {
+        padding: 5px;
+    }
+
+    .courses-page01 .card-block .card-title {
+        font-size: 16px;
+    }
+
+    .courses-page01 .card-block .card-text {
+        font-size: 14px;
+    }
+
+    .courses-page01 .card-block .btn-primary {
+        font-size: 14px;
+    }
+
+    .table-cont table tr th {
+        font-size: 15px;
+    }
+
+    .table-cont table tr td {
+        font-size: 14px;
+        text-align: left;
+    }
+
+    .fea-tit {
+        font-size: 20px;
+    }
+
+    .fea-list li {
+        font-size: 14px;
+    }
+
+    .course-apply form .btn-primary {
+        padding: 5px 20px;
+        font-size: 15px;
+    }
+
+    .photo-gallery h1 {
+        font-size: 25px;
+    }
+
+    .franshise01 h1 {
+        font-size: 38px;
+    }
+
+    .franshise01 p {
+        font-size: 14px;
+    }
+
+    .franshise01 p a {
+        font-size: 15px;
+    }
+
+    .bridal-left {
+        margin: 20px auto !important;
+    }
+
+    .sub-headi01 {
+        font-size: 44px;
+    }
+
+    #what-people-say .item .cont-bd {
+        height: 430px !important;
+    }
+}
+
+
+@media screen and (max-width:575px) {
+    .sub-headi01 {
+        font-size: 32px;
+    }
+
+}
+
+
+
+/* ===============================aadded==================================== */
+@media screen and (max-width:1440px) {
+
+    header .container-fluid {
+        width: 95%;
+    }
+
+    .float-img02 img {
+        max-width: 100%;
+        width: 75px;
+        opacity: 0.5;
+        right: 5%;
+    }
+
+    .float-img01 img {
+        max-width: 100%;
+        width: 75px;
+        opacity: 0.5;
+    }
+
+    .services-detail01 .container-fluid {
+        width: 90%;
+    }
+
+    .cont-bd p {
+        font-size: 14px;
+        line-height: 24px;
+    }
+
+    #what-people-say .item .cont-bd {
+        height: 320px !important;
+    }
+}
+
+@media screen and (max-width:1199px) {
+    #header .logo img {
+        max-height: 90px !important;
+    }
+
+    header .container-fluid {
+        width: 99%;
+    }
+
+    .navbar a,
+    .navbar a:focus {
+        padding: 10px 0 10px 15px;
+    }
+
+    .faq .accordion {
+        font-size: 16px;
+        padding: 10px 15px;
+    }
+
+    .custom-h2 h2 {
+        font-size: 35px;
+        margin: 15px;
+    }
+
+    section {
+        padding: 40px 0;
+    }
+
+    .services-detail01 {
+        padding: 20px 0px;
+    }
+
+    .cont-bd p {
+        font-size: 16px;
+        line-height: 24px;
+    }
+}
+
+@media screen and (max-width:991px) {
+    .float-img03 img {
+        width: 30px;
+    }
+
+    .float-img04 img {
+        position: absolute;
+        top: 150px;
+        left: 30px;
+        width: 36px;
+    }
+
+    .float-img05 img {
+        width: 30px;
+    }
+
+    .services-detail01 .container-fluid {
+        width: 99%;
+    }
+
+    .ser-det-cont p {
+        font-size: 16px;
+        line-height: 30px;
+    }
+
+    .ser-det-cont h2 {
+        line-height: 50px;
+        font-size: 26px;
+    }
+
+    #what-people-say .item .cont-bd {
+        height: 230px !important;
+    }
+}
+
+@media screen and (max-width:767px) {
+    #header .logo img {
+        max-height: 70px !important;
+    }
+
+    .card-header {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+    }
+
+    .card-header img {
+        width: 70%;
+    }
+
+    .float-img02 img {
+        max-width: 100%;
+        width: 40px;
+        opacity: 0.5;
+        right: 5%;
+    }
+
+    .float-img01 img {
+        max-width: 100%;
+        width: 40px;
+        opacity: 0.5;
+    }
+
+    .float-img05 img {
+        display: none;
+    }
+
+    .floatright a {
+        color: #fdcfa3;
+        font-size: 18px;
+    }
+
+    .faq .accordion {
+        font-size: 15px;
+        padding: 5px 10px;
+    }
+
+    .faq {
+        border: 1px solid rgba(0, 0, 0, 0.2);
+
+        margin: 10px 10px;
+    }
+
+    .accordion i {
+        font-size: 16px;
+        color: #000 !important;
+    }
+
+    .custom-h2 h2 {
+        font-size: 40px;
+    }
+
+    .footer-info {
+        display: flex;
+        justify-content: center;
+    }
+
+    .about-03 {
+        padding: 50px 0px;
+    }
+
+    .services-detail01 {
+        padding: 10px 0px;
+    }
+
+    .sub-headi01 {
+        font-size: 36px;
+    }
+
+    .rental-jewellery01 .card-header img {
+        width: 60%;
+    }
+
+    .rental-jewellery01 .card-header {
+        flex-direction: column;
+    }
+
+    .rental-jewellery01 .card-header .card-text a {
+        padding: 10px 30px;
+        font-size: 11px;
+    }
+
+    .franshise01 h1 {
+        font-size: 26px;
+    }
+}
+
+@media screen and (max-width:575px) {
+    .float-img04 img {
+        position: absolute;
+        top: 40px;
+        left: 30px;
+        width: 25px;
+    }
+
+    section {
+        padding: 20px 0;
+    }
+
+    .sub-headi01 {
+        font-size: 28px;
+    }
+
+    .ser-det-cont p {
+        font-size: 14px;
+        line-height: 28px;
+    }
+
+    .servicepage01 ul li {
+        font-size: 14px;
+    }
+
+    .sub-headi01 {
+        font-size: 22px;
+    }
+
+    .cont-bd p {
+        font-size: 13px;
+        line-height: 24px;
+    }
+
+    .contact-us01 .flex-row {
+        flex-direction: column !important;
+    }
+}
+
+@media screen and (max-width:425px) {
+    .custom-h2 h2 {
+        font-size: 26px;
+    }
+
+    .faq .accordion {
+        font-size: 14px;
+    }
+
+    .ser-det-cont h2 {
+        line-height: 50px;
+        font-size: 22px;
+    }
+
+    #what-people-say .item .cont-bd {
+        height: 260px !important;
+    }
+}
